@@ -2,10 +2,14 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="only light">
 <meta name="theme-color" content="#00686F">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Аптека РНИМУ">
 <title>Аптека Пироговского университета (РНИМУ)</title>
+<link rel="manifest" href="manifest.json">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -15,9 +19,9 @@
     <span id="brand">Аптека Пироговского университета</span>
   </div>
   <div class="lang-pill"><button id="ru" type="button">RU</button><button id="en" type="button">EN</button></div>
-  <button id="acc" type="button" class="icon-btn">👓</button>
+  <button id="acc" type="button" class="icon-btn" title="Крупный шрифт">👓</button>
   <button id="inst" type="button">⬇️ Установить</button>
-  <a href="tel:+74954340000" class="icon-btn">📞</a>
+  <a href="tel:+79028450340" class="icon-btn" title="Позвонить">📞</a>
 </header>
 <div class="ticker" id="ticker"></div>
 <main id="app">Загрузка… / Loading…</main>
