@@ -6,197 +6,23 @@
 <meta name="color-scheme" content="only light">
 <meta name="theme-color" content="#00686F">
 <title>Аптека Пироговского университета (РНИМУ)</title>
-<style>
-:root{color-scheme:only light;--t:#00686F;--c:#C8104A;--tx:#1F2937;--bg:#F4F7F8;--ln:#D7E2E4}
-*{box-sizing:border-box;margin:0}
-html,body{background:#F4F7F8;color:#1F2937;font-family:system-ui,sans-serif;line-height:1.4}
-html{font-size:16px}
-html.a11y{font-size:20px;--tx:#000;--t:#00464B;--c:#96002F}
-body{padding-bottom:5.5rem}
-header{position:sticky;top:0;z-index:9;background:#00686F;color:#fff;padding:.5rem;display:flex;flex-wrap:wrap;gap:.35rem;align-items:center}
-.brand{flex:1 0 100%;display:flex;gap:.5rem;align-items:center;font-weight:700;font-size:.92rem}
-.brand svg{width:2.4rem;height:2.4rem;background:#fff;border-radius:.55rem;padding:2px;flex:none}
-header button,header a{min-width:2.5rem;min-height:2.6rem;border:1px solid #fff9;border-radius:.7rem;background:transparent;color:#fff;font-weight:700;display:grid;place-items:center;text-decoration:none}
-header button.on{background:#fff;color:#00464B}
-#inst{flex:1;background:#C8104A;border:0}
-main{max-width:46rem;margin:0 auto;padding:.85rem}
-h1{font-size:1.3rem;margin:.2rem 0 .6rem}
-h2{font-size:1.1rem;margin:.9rem 0 .5rem}
-button,.btn,input,select,textarea{font:inherit;min-height:2.8rem;border-radius:.75rem}
-button,.btn{border:0;background:#C8104A;color:#fff;font-weight:600;padding:.45rem .8rem;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
-input,select,textarea{width:100%;border:1px solid #D7E2E4;padding:.55rem .75rem;background:#fff;color:#111;margin-bottom:.55rem}
-.card{background:#fff;border:1px solid #D7E2E4;border-radius:1rem;padding:.85rem;margin-bottom:.7rem}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
-.cat{background:#E3F4EF;color:#1F2937;flex-direction:column;gap:.4rem;min-height:7.6rem;padding:.45rem;font-weight:700;font-size:.86rem}
-.cat:nth-child(even){background:#E6F0FA}
-.cat-art{width:100%;height:4rem;object-fit:contain;background:#fff;border-radius:.5rem}
-.pic{width:100%;height:9.5rem;object-fit:contain;background:#fff;border-radius:.7rem;border:1px solid #eef3f4;margin-bottom:.4rem}
-.chips{display:flex;gap:.4rem;overflow-x:auto;padding-bottom:.45rem}
-.chips button{flex:none;background:#fff;color:#00686F;border:2px solid #00686F;min-height:2.3rem;font-size:.82rem}
-.chips button.on{background:#00686F;color:#fff}
-.hero{background:#00686F;color:#fff;border-radius:1.1rem;padding:.9rem;margin-bottom:.8rem}
-.hero h1{color:#fff}.hero .grid{margin-top:.45rem}.hero button{background:#fff;color:#00464B}
-.pill{display:inline-block;background:#E6F0FA;border-radius:1rem;padding:.1rem .5rem;font-size:.76rem;margin:.12rem .18rem .12rem 0;font-weight:600}
-.ok{background:#D9F5DF;color:#14532D}.rx{background:#FDE6EC;color:#9B0033}
-.row{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:.55rem}.row>*{flex:1 1 7.5rem}
-.note{border-left:5px solid #C8104A;background:#FDECEF;color:#1F2937;padding:.65rem .8rem;margin:.7rem 0;border-radius:.5rem;font-size:.9rem}
-summary{font-weight:700;cursor:pointer}
-nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:#fff;border-top:1px solid #D7E2E4}
-nav button{flex:1;min-width:0;background:none;color:#1F2937;flex-direction:column;font-size:.66rem;padding:.3rem 0;border-radius:0;min-height:3.5rem}
-nav button.on{color:#C8104A;box-shadow:inset 0 3px #C8104A}
-dialog{width:min(94vw,28rem);border:0;border-radius:1rem;padding:1rem;background:#fff;color:#111;margin:auto}
-dialog::backdrop{background:rgba(0,0,0,.45)}
-.small{font-size:.78rem;color:#556}.price{font-size:1.12rem;font-weight:800;color:#00686F;margin:.3rem 0}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-<div class="brand">
-<svg viewBox="0 0 64 64"><path d="M8 32V8l24 17L56 8v24h-9V25L32 36 17 25v7z" fill="#C8104A"/><path d="M8 36h11v6c0 17 26 17 26 0v-6h11v6c0 29-48 29-48 0z" fill="#00686F"/></svg>
-<span id="brand">Аптека Пироговского университета (РНИМУ)</span>
-</div>
-<button id="ru" type="button">RU</button>
-<button id="en" type="button">EN</button>
-<button id="acc" type="button">👓</button>
-<button id="inst" type="button">⬇️ Установить</button>
-<a href="tel:+74954340000">📞</a>
+  <div class="brand">
+    <svg viewBox="0 0 64 64"><path d="M8 32V8l24 17L56 8v24h-9V25L32 36 17 25v7z" fill="#C8104A"/><path d="M8 36h11v6c0 17 26 17 26 0v-6h11v6c0 29-48 29-48 0z" fill="#00686F"/></svg>
+    <span id="brand">Аптека Пироговского университета</span>
+  </div>
+  <div class="lang-pill"><button id="ru" type="button">RU</button><button id="en" type="button">EN</button></div>
+  <button id="acc" type="button" class="icon-btn">👓</button>
+  <button id="inst" type="button">⬇️ Установить</button>
+  <a href="tel:+74954340000" class="icon-btn">📞</a>
 </header>
+<div class="ticker" id="ticker"></div>
 <main id="app">Загрузка… / Loading…</main>
 <nav id="nav"></nav>
 <dialog id="dlg"></dialog>
-<script>
-window.onerror=function(m,s,l){document.getElementById('app').innerHTML='<div class="note">Error: '+m+' (line '+l+')</div>';};
-(function(){
-var TEL='tel:+74954340000',TG='https://t.me/pirogov_pharmacy',WA='https://wa.me/74954340000',MAIL='pharmacy.project@rsmu.ru';
-var MAP='https://yandex.ru/maps/?text='+encodeURIComponent('РНИМУ им. Н.И Пирогова, ул. Островитянова, 1');
-var $=function(s){return document.querySelector(s);};
-function load(k,d){try{var v=localStorage.getItem(k);return v===null?d:JSON.parse(v);}catch(e){return d;}}
-function save(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
-var L=load('lang',0)===1?1:0,A=load('a11y',false)===true,orders=load('orders',[]);
-if(!Array.isArray(orders))orders=[];
-var view='home',filter='all',query='',installEvent=null;
-function t(s){var p=String(s).split('|');return p[L]||p[0]||'';}
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return '&#'+c.charCodeAt(0)+';';});}
-function boxSVG(col,label,sub){
-return 'data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 160"><rect width="220" height="160" fill="#F8FBFC"/><ellipse cx="110" cy="140" rx="70" ry="10" fill="#DCE6E8"/><polygon points="38,40 145,26 182,44 75,60" fill="#fff" stroke="#C9D8DC" stroke-width="2"/><polygon points="75,60 182,44 182,126 75,142" fill="'+col+'" stroke="#B6C8CC" stroke-width="2"/><polygon points="38,40 75,60 75,142 38,122" fill="#E8F1F3" stroke="#C9D8DC" stroke-width="2"/><rect x="88" y="70" width="82" height="18" rx="3" fill="#fff" opacity="0.92"/><text x="92" y="83" font-family="Arial" font-size="10" font-weight="700" fill="#1F2937">'+esc(label).slice(0,15)+'</text><rect x="88" y="94" width="66" height="12" rx="2" fill="#fff" opacity="0.8"/><text x="92" y="103" font-family="Arial" font-size="8" fill="#1F2937">'+esc(sub).slice(0,18)+'</text></svg>');
-}
-function catSVG(bg,col,sym){
-return 'data:image/svg+xml,'+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 100"><rect width="200" height="100" rx="12" fill="'+bg+'"/><polygon points="48,36 122,26 148,38 74,48" fill="#fff" stroke="#C8D8DC" stroke-width="1.5"/><polygon points="74,48 148,38 148,82 74,92" fill="'+col+'" stroke="#B6C8CC" stroke-width="1.5"/><polygon points="48,36 74,48 74,92 48,80" fill="#EEF6F7" stroke="#C8D8DC" stroke-width="1.5"/><circle cx="162" cy="30" r="18" fill="#fff"/><text x="162" y="37" text-anchor="middle" font-size="20">'+sym+'</text></svg>');
-}
-var CATS=[
-{id:'w',bg:'#E3F4EF',col:'#00686F',name:'Зимняя аптечка|Winter Care',sym:'❄️'},
-{id:'sp',bg:'#EAF3FB',col:'#1E6B9B',name:'Весенняя аптечка|Spring Care',sym:'🌷'},
-{id:'su',bg:'#E6F4EA',col:'#C96A00',name:'Летняя аптечка|Summer Care',sym:'☀️'},
-{id:'au',bg:'#FDF1E3',col:'#A8551B',name:'Осенняя аптечка|Autumn Care',sym:'🍂'},
-{id:'pain',bg:'#FDECEF',col:'#C8104A',name:'Обезболивающие и жаропонижающие|Pain & Fever',sym:'🌡️'},
-{id:'aid',bg:'#E3F4EF',col:'#007A78',name:'Первая помощь|First Aid',sym:'🩹'},
-{id:'vit',bg:'#EAF3FB',col:'#2B6CB0',name:'Витамины и БАДы|Vitamins',sym:'💊'},
-{id:'gi',bg:'#E6F4EA',col:'#2F855A',name:'Желудочно-кишечные|Digestive',sym:'🍵'},
-{id:'heart',bg:'#FDECEF',col:'#B91C1C',name:'Сердце и давление|Heart & BP',sym:'❤️'},
-{id:'mom',bg:'#FDF4E7',col:'#B7791F',name:'Мама и ребёнок|Mother & Child',sym:'👶'},
-{id:'rx',bg:'#EEF2FF',col:'#4338CA',name:'Рецептурные препараты|Prescription',sym:'📄'}
-];
-var PRODS=[
-{name:'Парацетамол 500 мг|Paracetamol 500 mg',cats:['pain','w'],price:60,col:'#00686F',sub:'500 мг • 20 таб.'},
-{name:'Ибупрофен 200 мг|Ibuprofen 200 mg',cats:['pain'],price:90,col:'#C8104A',sub:'200 мг • 50 таб.'},
-{name:'Лоратадин 10 мг|Loratadine 10 mg',cats:['sp'],price:110,col:'#2B6CB0',sub:'10 мг • 10 таб.'},
-{name:'Витамин D3 2000 МЕ|Vitamin D3 2000 IU',cats:['w','vit'],price:480,col:'#C96A00',sub:'2000 МЕ • 60 капс.'},
-{name:'Пантенол спрей 5%|Panthenol spray 5%',cats:['su','aid','mom'],price:420,col:'#007A78',sub:'5% • 130 г'},
-{name:'Нафазолин 0,1%|Naphazoline 0.1%',cats:['w'],price:80,col:'#00686F',sub:'0,1% • 15 мл'},
-{name:'Крем SPF 50|Sunscreen SPF 50',cats:['su'],price:650,col:'#C96A00',sub:'SPF 50 • 100 мл'},
-{name:'Сироп от кашля|Cough syrup',cats:['au','w'],price:390,col:'#A8551B',sub:'100 мл'},
-{name:'Солевой спрей|Saline nasal spray',cats:['mom','au'],price:260,col:'#2B6CB0',sub:'0,65% • 150 мл'},
-{name:'Соли регидратации|Rehydration salts',cats:['su','gi'],price:180,col:'#2F855A',sub:'4,2 г • 10 саше'},
-{name:'Смектит|Diosmectite',cats:['gi'],price:210,col:'#2F855A',sub:'3 г • 10 саше'},
-{name:'Витамин C + цинк|Vitamin C + zinc',cats:['au','sp','vit'],price:390,col:'#C8104A',sub:'500 мг • 30 таб.'},
-{name:'Фолиевая кислота|Folic acid',cats:['mom','vit'],price:150,col:'#B7791F',sub:'400 мкг • 50 таб.'},
-{name:'Пластыри|Plaster set',cats:['aid'],price:130,col:'#007A78',sub:'20 шт.'},
-{name:'Тонометр|BP monitor',cats:['heart'],price:2400,col:'#B91C1C',sub:'Авто • плечевой'},
-{name:'Амоксициллин 500 мг|Amoxicillin 500 mg',cats:['rx'],rx:true,price:190,col:'#4338CA',sub:'500 мг • 20 капс.'},
-{name:'Амлодипин 5 мг|Amlodipine 5 mg',cats:['rx','heart'],rx:true,price:170,col:'#4338CA',sub:'5 мг • 30 таб.'}
-];
-var FAQ=[
-['Как забронировать лекарство?|How do I reserve a medicine?','Нажмите «Забронировать» и заполните форму.|Tap Reserve and fill in the form.'],
-['Есть доставка в общежитие?|Is dorm delivery available?','Для безрецептурных товаров после подтверждения.|For OTC items after confirmation.'],
-['Есть скидки студентам?|Student discounts?','Уточняйте в аптеке, возьмите пропуск.|Ask at the pharmacy with your ID.'],
-['Можно отправить фото рецепта?|Upload prescription photo?','Да, в Telegram или WhatsApp. Оригинал при получении.|Yes via Telegram/WhatsApp. Original on pickup.'],
-['Что если товара нет?|Out of stock?','Фармацевт сообщит срок или аналог.|Pharmacist will give restock date or alternative.'],
-['Консультируют на английском?|English supported?','Приложение на русском и английском.|App available in Russian and English.']
-];
-var rxNote='Рецептурные препараты отпускаются только по рецепту врача.|Prescription medicines require a valid prescription.';
-function catName(id){for(var i=0;i<CATS.length;i++)if(CATS[i].id===id)return t(CATS[i].name);return '';}
-function link(h,s){return '<a class="btn" href="'+h+'" target="'+(h.indexOf('http')===0?'_blank':'_self')+'">'+s+'</a>';}
-function productCard(p,i){
-var img=boxSVG(p.col,t(p.name).split(' ')[0],p.sub);
-return '<article class="card"><img class="pic" src="'+img+'" alt="'+esc(t(p.name))+'"><b>'+esc(t(p.name))+'</b><div style="margin-top:.25rem"><span class="pill">'+esc(catName(p.cats[0]))+'</span><span class="pill '+(p.rx?'rx':'')+'">'+(p.rx?t('По рецепту|Rx'):t('Без рецепта|OTC'))+'</span><span class="pill ok">'+t('В наличии|In stock')+'</span></div><div class="price">'+p.price+' ₽ <span class="small">('+t('демо|demo')+')</span></div><div class="row"><button type="button" onclick="window.__reserve('+i+')">'+t('Забронировать|Reserve')+'</button></div></article>';
-}
-function renderList(){
-var q=query.trim().toLowerCase();
-var html=PRODS.map(function(p,i){
-var m=filter==='all'||(filter==='otc'?!p.rx:p.cats.indexOf(filter)!==-1);
-var txt=(p.name+' '+p.cats.map(catName).join(' ')+' '+p.sub).toLowerCase();
-return (m&&txt.indexOf(q)!==-1)?productCard(p,i):'';
-}).join('');
-if($('#list'))$('#list').innerHTML=html||'<div class="card">'+t('Ничего не найдено.|Nothing found.')+'</div>';
-}
-function searchHTML(){return '<form onsubmit="window.__findItems(event)" style="display:flex;gap:.4rem"><input type="search" id="q" value="'+esc(query)+'" placeholder="'+t('Поиск лекарств...|Search medicines...')+'"><button type="submit" style="flex:none">'+t('Найти|Search')+'</button></form>';}
-window.__findItems=function(e){e.preventDefault();query=$('#q')?$('#q').value:'';if(view==='home'){filter='all';go('catalog');}else renderList();};
-function homeView(){
-var seasons=[['w','❄️ Зима|❄️ Winter'],['sp','🌷 Весна|🌷 Spring'],['su','☀️ Лето|☀️ Summer'],['au','🍂 Осень|🍂 Autumn']];
-return searchHTML()+'<section class="hero"><h1>'+t('Сезонная забота круглый год|Care for every season')+'</h1><div class="grid">'+seasons.map(function(s){return '<button type="button" onclick="window.__pick(\''+s[0]+'\')">'+t(s[1])+'</button>';}).join('')+'</div></section><h2>'+t('Категории|Categories')+'</h2><div class="grid">'+CATS.map(function(c){return '<button type="button" class="cat" onclick="window.__pick(\''+c.id+'\')"><img class="cat-art" src="'+catSVG(c.bg,c.col,c.sym)+'" alt=""><span>'+esc(t(c.name))+'</span></button>';}).join('')+'</div><div class="card" style="margin-top:.8rem">✔️ '+t('Проект Пироговского университета • Поддержка студентов|Pirogov University Project • Student Support')+'</div>';
-}
-function catalogView(){
-var chips=[{id:'all',name:'Все|All'},{id:'otc',name:'Без рецепта|OTC'}].concat(CATS);
-return '<h1>'+t('Каталог|Catalog')+'</h1>'+searchHTML()+'<div class="chips">'+chips.map(function(c){return '<button type="button" class="'+(filter===c.id?'on':'')+'" onclick="window.__pick(\''+c.id+'\')">'+esc(t(c.name))+'</button>';}).join('')+'</div><div class="note">'+t(rxNote)+'</div><div class="grid" id="list"></div>'+(orders.length?'<h2>'+t('Мои брони|My reservations')+'</h2>'+orders.map(function(o){return '<div class="card" style="white-space:pre-wrap">'+esc(o)+'</div>';}).join(''):'');
-}
-function consultView(){
-return '<h1>'+t('Онлайн-консультация|Online consultation')+'</h1><div class="card"><b>'+t('Дежурный фармацевт|Duty pharmacist')+'</b><p>'+t('Поможем с приёмом лекарств и выбором.|We help with medicines and choices.')+'</p><div class="row">'+link(TG,'Telegram')+link(WA,'WhatsApp')+link(TEL,t('Позвонить|Call'))+'</div></div><form class="card" onsubmit="window.__ask(event)"><input id="nm" required placeholder="'+t('Ваше имя|Your name')+'"><textarea id="msg" rows="4" required placeholder="'+t('Ваш вопрос|Your question')+'"></textarea><button type="submit">'+t('Сформировать сообщение|Create message')+'</button></form><div class="note">🚑 '+t('При неотложных состояниях звоните 103.|For emergencies call 103.')+'</div>';
-}
-function faqView(){return '<h1>'+t('Частые вопросы|FAQ')+'</h1>'+FAQ.map(function(f){return '<details class="card"><summary>'+t(f[0])+'</summary><p style="margin-top:.4rem">'+t(f[1])+'</p></details>';}).join('');}
-function contactView(){return '<h1>'+t('Контакты|Contact')+'</h1><div class="card"><p>📍 '+t('г. Москва, ул. Островитянова, д. 1, РНИМУ им. Н.И. Пирогова|1 Ostrovityanova St., Moscow, Pirogov University')+'</p><p>🕗 '+t('Пн–Сб 08:00–21:00 · Вс 09:00–18:00|Mon–Sat 08:00–21:00 · Sun 09:00–18:00')+'</p><div class="row">'+link(TEL,'📞 +7 (495) 434-00-00')+link('mailto:'+MAIL,'✉️ '+MAIL)+link(TG,'Telegram')+link(WA,'WhatsApp')+link(MAP,t('Яндекс Карты|Yandex Maps'))+'</div></div>';}
-var VIEWS={home:homeView,catalog:catalogView,consult:consultView,faq:faqView,contact:contactView};
-function go(v){view=v;render();window.scrollTo(0,0);}
-window.__go=go;
-window.__pick=function(f){filter=f;query='';go('catalog');};
-window.__closeDlg=function(){if($('#dlg')&&$('#dlg').open)$('#dlg').close();};
-window.__reserve=function(i){
-var p=PRODS[i],dlg=$('#dlg');if(!p||!dlg)return;
-dlg.innerHTML='<form onsubmit="window.__order(event,'+i+')"><h2>'+esc(t(p.name))+'</h2><input id="on" required placeholder="'+t('Имя|Name')+'"><input id="oc" required placeholder="'+t('Телефон или Telegram|Phone or Telegram')+'"><div class="row"><button type="submit">'+t('Сформировать бронь|Create reservation')+'</button><button type="button" onclick="window.__closeDlg()">'+t('Закрыть|Close')+'</button></div></form>';
-dlg.showModal();
-};
-window.__order=function(e,i){
-e.preventDefault();
-var p=PRODS[i],txt=t('Бронь|Reservation')+': '+t(p.name)+', '+p.price+' ₽\n'+t('Имя|Name')+': '+$('#on').value+'\n'+t('Контакт|Contact')+': '+$('#oc').value;
-orders.push(txt);save('orders',orders);render();showOutput(txt);
-};
-window.__ask=function(e){e.preventDefault();showOutput(t('Вопрос|Question')+'\n'+$('#nm').value+': '+$('#msg').value);};
-function showOutput(txt){
-var dlg=$('#dlg');
-dlg.innerHTML='<h2>'+t('Сообщение готово|Message ready')+'</h2><textarea id="out" rows="6" readonly></textarea><div class="row"><button type="button" onclick="window.__copyText(this)">'+t('Копировать|Copy')+'</button>'+link(WA+'?text='+encodeURIComponent(txt),'WhatsApp')+link(TG,'Telegram')+'<button type="button" onclick="window.__closeDlg()">'+t('Закрыть|Close')+'</button></div>';
-$('#out').value=txt;if(!dlg.open)dlg.showModal();
-}
-window.__copyText=function(btn){
-var o=$('#out');o.select();try{if(document.execCommand('copy'))btn.textContent=t('Скопировано|Copied');}catch(e){}
-};
-function render(){
-document.documentElement.lang=L?'en':'ru';
-document.documentElement.classList.toggle('a11y',A);
-document.title=t('Аптека Пироговского университета (РНИМУ)|Pirogov University Pharmacy');
-if($('#brand'))$('#brand').textContent=document.title;
-$('#ru').className=L?'':'on';$('#en').className=L?'on':'';$('#acc').className=A?'on':'';
-$('#inst').textContent=t('⬇️ Установить|⬇️ Install');
-$('#app').innerHTML=VIEWS[view]();
-var tabs=[['home','🏠','Главная|Home'],['catalog','🛍️','Каталог|Catalog'],['consult','💬','Консульт.|Consult'],['faq','❓','Вопросы|FAQ'],['contact','📍','Контакты|Contact']];
-$('#nav').innerHTML=tabs.map(function(n){return '<button type="button" class="'+(view===n[0]?'on':'')+'" onclick="window.__go(\''+n[0]+'\')"><span>'+n[1]+'</span>'+t(n[2])+'</button>';}).join('');
-if(view==='catalog'){renderList();if($('#q'))$('#q').addEventListener('input',function(e){query=e.target.value;renderList();});}
-}
-window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();installEvent=e;});
-$('#ru').addEventListener('click',function(){L=0;save('lang',L);render();});
-$('#en').addEventListener('click',function(){L=1;save('lang',L);render();});
-$('#acc').addEventListener('click',function(){A=!A;save('a11y',A);render();});
-$('#inst').addEventListener('click',function(){if(installEvent){installEvent.prompt();installEvent=null;}else alert(t('Android: меню браузера → Добавить на главный экран.|Android: browser menu → Add to Home screen.'));});
-render();
-})();
-</script>
+<script src="app.js"></script>
 </body>
 </html>
